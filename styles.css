@@ -1,0 +1,24 @@
+
+
+
+
+
+
+body{
+    background-color: white;
+    margin: 0;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    color: #333;
+    padding: 10px;
+}
+
+header h1{
+    margin: auto;
+    font-size: 30px;
+    text-align: center;
+}
